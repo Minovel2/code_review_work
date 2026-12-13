@@ -26,7 +26,7 @@ public class Calculator {
     }
 
     public int solver_Minovel2() {
-    return add(dif(times(15, 4), div(60, 5)), div(12, 3));
+        return add(dif(times(15, 4), div(60, 5)), div(12, 3));
     }
   
     public int solver_robos(float albedo, float sigma, float wi, float wo){
