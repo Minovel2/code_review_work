@@ -36,7 +36,7 @@ class CalculatorTest {
     }
 
     @Test
-    void solver() {
-        assertEquals(30, calculator.solver());
+    void solver_Minovel2() {
+        assertEquals(52, calculator.solver_Minovel2());
     }
 }
